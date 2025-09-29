@@ -1,0 +1,26 @@
+.sing div.camp {
+    width: 50%;
+    align-content: center;
+}
+
+.sing div.camp.fixed {
+    height: 100vh;
+}
+
+.sing label {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.sing button {
+    background-color: #4A90E2;
+    border-radius: 1em;
+    border: 0em;
+    padding: 1em 5em;
+    margin: 3em 0em 1.5em 0em;
+}
+
+.sing a {
+    color: #4A90E2;
+}

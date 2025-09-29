@@ -1,0 +1,24 @@
+@font-face {
+  font-family: "Amiko_Bold"; src: url('./font/Amiko-Bold.ttf');
+}
+
+@font-face {
+  font-family: "Amiko_Regular"; src: url('./font/Amiko-Regular.ttf');
+}
+
+@font-face {
+  font-family: "Amiko_SemiBold"; src: url('./font/Amiko-SemiBold.ttf');
+}
+
+body {
+  margin: 0;
+}
+
+body,
+input {
+  font-family: 'Amiko_Regular';
+}
+
+button {
+  font-family: 'Amiko_SemiBold';
+}
